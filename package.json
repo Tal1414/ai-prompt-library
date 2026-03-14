@@ -1,0 +1,13 @@
+{
+  "name": "ai-prompt-library",
+  "version": "1.0.0",
+  "description": "Free library of curated AI prompts for ChatGPT, Claude, and other AI tools",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 3000",
+    "start": "python3 -m http.server 8080"
+  },
+  "keywords": ["ai", "prompts", "chatgpt", "claude", "productivity"],
+  "author": "",
+  "license": "MIT"
+}
